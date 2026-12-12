@@ -63,7 +63,7 @@ p{margin:0}a{color:var(--brand)}
 .wm span{-webkit-text-stroke:.11em var(--brand-lo);paint-order:stroke fill;text-shadow:0 .05em 0 var(--brand-lo),0 .09em 0 var(--brand-lo),0 .13em 0 var(--brand-lo),0 .26em .3em rgba(20,8,45,.35)}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none}
 /* botones 3D */
-.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:13px 26px;border-radius:999px;font:800 17px Nunito,sans-serif;text-decoration:none;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:13px 26px;border-radius:999px;font:800 17px Nunito,sans-serif;text-decoration:none;border:0;cursor:pointer;white-space:nowrap;transition:transform .15s,box-shadow .15s}
 .btn-main{background:linear-gradient(180deg,var(--brand-hi),var(--brand));color:#fff;box-shadow:0 6px 0 var(--brand-lo),0 16px 26px -10px rgba(75,44,130,.7),inset 0 2px 0 rgba(255,255,255,.25)}
 .btn-pop{background:linear-gradient(180deg,#FFF7C4,#FFE600);color:var(--brand-lo);box-shadow:0 6px 0 #B89A00,0 18px 30px -10px rgba(255,230,0,.55),inset 0 2px 0 rgba(255,255,255,.7)}
 .btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:2px solid rgba(255,255,255,.55);backdrop-filter:blur(6px)}
@@ -76,7 +76,7 @@ header::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:3px
 .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px max(5vw,16px);max-width:1280px;margin:0 auto}
 .nav .logo svg{width:60px;height:60px;filter:drop-shadow(0 4px 6px rgba(46,23,87,.25))}
 .nav ul{display:flex;gap:6px 26px;list-style:none;margin:0;padding:0}
-.nav ul a{text-decoration:none;font-weight:800;color:var(--soft);padding:10px 0;display:inline-block;position:relative}
+.nav ul a{white-space:nowrap;text-decoration:none;font-weight:800;color:var(--soft);padding:10px 0;display:inline-block;position:relative}
 .nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:3px;border-radius:3px;background:var(--flu);transform:scaleX(0);transition:transform .2s}
 .nav ul a:hover{color:var(--brand)}.nav ul a:hover::after{transform:scaleX(1)}
 /* hero noche */
@@ -189,6 +189,7 @@ footer h3{color:#fff}footer a{color:#fff}
 .foot small{display:block;margin-top:28px;color:#BBA8E0}
 .wa{position:fixed;right:18px;bottom:18px;z-index:30;width:64px;height:64px;border-radius:50%;background:linear-gradient(180deg,#2BD46B,#1FAF55);display:grid;place-items:center;box-shadow:0 5px 0 #127A3A,0 14px 24px rgba(0,0,0,.3)}
 .wa svg{width:34px;height:34px}
+@media(max-width:1120px){.nav ul{display:none}}
 @media(max-width:1020px){.packs,.who,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.safe{grid-template-columns:1fr}.pack.star{transform:none}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.ph.big{grid-row:span 1}}
 @media(max-width:860px){.hero .wrap,.diff,.book,.foot{grid-template-columns:1fr}.stage{order:-1}.nav ul{display:none}}
 @media(max-width:600px){.hide-sm{display:none}.packs,.who,.steps,.pillars,form{grid-template-columns:1fr}.nav .btn{padding:10px 16px;min-height:44px;font-size:15px}.nav .wm{font-size:22px}.nav .logo svg{width:44px;height:44px}.ph.big,.ph.wide{grid-column:span 2}}
