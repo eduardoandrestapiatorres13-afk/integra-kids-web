@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://integra-kids.netlify.app/sitemap.xml
+Sitemap: https://eduardoandrestapiatorres13-afk.github.io/integra-kids-web/sitemap.xml
